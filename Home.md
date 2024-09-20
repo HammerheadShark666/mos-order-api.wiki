@@ -22,6 +22,10 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
+### Order Microservice Database Design
+
+<img src="https://github.com/user-attachments/assets/2954e36f-539d-461b-9499-d106510dda8d" width="60%"/>  
+
 ### Code
 
 The code for **mos-order-api** can be found at [code](https://github.com/HammerheadShark666/mos-order-api)
